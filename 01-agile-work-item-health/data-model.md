@@ -21,6 +21,12 @@ Define the data structure required for the Agile Work Item Health Monitor.
 | ParentID | Integer | Parent work item |
 | Blocked | Boolean | Whether work is blocked |
 
+| Field           | Type    | Description                                     |
+| --------------- | ------- | ----------------------------------------------- |
+| Environment     | Text    | Development, QA, UAT, Production                |
+| DependencyCount | Integer | Number of dependencies associated with the item |
+
+
 ## Supporting Data
 
 ### Team Member

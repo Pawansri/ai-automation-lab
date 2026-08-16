@@ -250,3 +250,5 @@ Document:
 - Priority 1 + overdue ≥1 day → Critical
 - Priority 1 + overdue ≥5 days → Very Critical
 - Blocked → minimum High (based on your original business decision)
+- Missing assignee → minimum Medium
+- Missing target date → minimum Medium

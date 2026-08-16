@@ -241,3 +241,12 @@ Potential future enhancements include:
 - Automated escalation
 - Historical risk analysis
 - AI-generated executive summaries
+---
+## 13. Severity Overrides
+
+Document:
+
+- Active + overdue → minimum High
+- Priority 1 + overdue ≥1 day → Critical
+- Priority 1 + overdue ≥5 days → Very Critical
+- Blocked → minimum High (based on your original business decision)

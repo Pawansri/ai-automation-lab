@@ -252,3 +252,15 @@ Document:
 - Blocked → minimum High (based on your original business decision)
 - Missing assignee → minimum Medium
 - Missing target date → minimum Medium
+
+### Important Scoring Rule
+
+Risk signals are additive when they independently apply to the work item.
+
+For example:
+
+Priority 1 + Overdue = 25 + 20 = 45
+
+Priority 1 + Overdue + Stale 5–9 days = 25 + 20 + 15 = 60
+
+A risk signal must only contribute points when its defined condition is actually met.
